@@ -1,4 +1,4 @@
-Program = catch the falling fruit
+Program = Across the things.
 
 how to play..
 
