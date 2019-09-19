@@ -1,9 +1,11 @@
 Program = Jet-pack Joyride based game
 
-To play fly up with jet pack trying to get as far as you can dodging obstacles that get harder overtime. 
+To play fly up with jet pack trying to get as far as you can dodging obstacles that get harder overtime. The longer you survive the higher the score.
+Objective is to get as far as possible and beat high score.
+
 Will have gravity and have ceiling.
 
 controls 
-
-space bar to go up and release to drop down.
+space bar to go up with maximum height being the ceiling.
+Space bar released to drop down until reaches floor or space bar is pressed.
 
