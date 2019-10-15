@@ -39,5 +39,4 @@
        const GRAVITYSUITHEIGHT = 50;
        const SPACEBAR = 32;
        const UPARROW = 38;
-Functions
-drawplayer
+## Array
