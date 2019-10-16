@@ -9,4 +9,6 @@ controls
 space bar to go up with maximum height being the ceiling.
 Space bar released to drop down until reaches floor or space bar is pressed.
 
-The game will have one powerUp gravity suit which makes space bar change gravity so player is going up or down. If you hit an obstacle with gravity suit you lose it but don't die
+The game will have powerUp gravity suit which makes space bar change gravity so player is going up or down. If you hit an obstacle with gravity suit you lose it but don't die
+
+Player will have a gun which can be used to shoot all obstacles other than lasers
