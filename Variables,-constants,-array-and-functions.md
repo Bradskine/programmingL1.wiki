@@ -1,42 +1,58 @@
 # Variables constants and arrays
 
 ##  Variables                      
-       player variables
-        var playerWidth = 70;
-        var playerHeight = 70;
-        var playerXpos = 160;
-        var playerYpos = 600;
-        var up = true;
+        player variables
+        playerWidth = 70;
+        playerHeight = 70;
+        playerXpos = 160;
+        playerYpos = 600;
+        up = true;
         playerSpeed varialbes
-        var playerYspeed = 0;
-        var playerMaxSpeed = -8;
+        playerYspeed = 0;
+        playerMaxSpeed = -8;
          grabity vars 
-        var gravityStrength = 0;
-        var gravityChangeSpeed = 0.5;
+        gravityStrength = 0;
+        gravityChangeSpeed = 0.5;
         Obstacle variables
-        var lasers = [];
-        var laserCount = 0;
-        var laserMaxCount = 1;
-        var laserXspeed = 0;
-        var minGap = 0;
-        var maxGap = 500;
-        var SpaceBarPressed = false;
-        var score = 1;
+        laserCount = 0;
+        laserMaxCount = 1;
+        laserXspeed = 0;
+        minGap = 0;
+         maxGap = 500;
+        SpaceBarPressed = false;
+        score = 1;
         //PowerUP/gravitysuit
-        var powerUps = [];
-        var powerUpActive = false;
+        powerUpActive = false;
         //game over
-        var gameOverScreen = new Image();
-        var gameFinished = false;
-        var name = prompt("What's your name")
-       
+        gameOverScreen = new Image();
+        gameFinished = false;
+        name = prompt("What's your name")
+        playerAcceleration = -0.5;
+       gravityMaxSpeed = 8;
    ## Constants
-       const playerAcceleration = -0.5;
-       const gravityMaxSpeed = 8;
-       const floor = 600;
-       const ceiling = 50;
-       const GRAVITYSUITWIDTH = 50;
-       const GRAVITYSUITHEIGHT = 50;
-       const SPACEBAR = 32;
-       const UPARROW = 38;
-## Array
+       floor = 600;
+       ceiling = 50;
+       GRAVITYSUITWIDTH = 50;
+       GRAVITYSUITHEIGHT = 50;
+       SPACEBAR = 32;
+       UPARROW = 38;
+      ## Functions
+     mainloop
+     window.onload
+     drawPlayer
+     PlayerMove
+     drawLasers
+     laserMove
+     drawScore
+     drawPowerUp
+     powerUpMove
+     randLaser
+     randPowerUp
+     keyPressed(evt)
+     keyReleased(evt)
+     colorRect(x, y, w, h, c)
+     drawImg(src, x, y, w, h)
+     gameOver
+    ## Arrays
+     powerUps = [];
+     lasers = [];
