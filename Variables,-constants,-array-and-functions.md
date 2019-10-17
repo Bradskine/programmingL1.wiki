@@ -36,7 +36,7 @@
        GRAVITYSUITHEIGHT = 50;
        SPACEBAR = 32;
        UPARROW = 38;
-     ## Functions
+     ## ### Functions
      mainloop
      window.onload
      drawPlayer
