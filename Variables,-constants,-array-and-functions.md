@@ -29,14 +29,14 @@
         name = prompt("What's your name")
         playerAcceleration = -0.5;
        gravityMaxSpeed = 8;
-   ## Constants
+   ## ## Constants
        floor = 600;
        ceiling = 50;
        GRAVITYSUITWIDTH = 50;
        GRAVITYSUITHEIGHT = 50;
        SPACEBAR = 32;
        UPARROW = 38;
-      ## Functions
+     ## Functions
      mainloop
      window.onload
      drawPlayer
