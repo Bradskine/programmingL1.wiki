@@ -38,9 +38,14 @@
        UPARROW = 38;
      ## ### Functions
      mainloop   // runs 60 times a second running the game
-
-     window.onload
+           //gameFinished == false then all the funcions in the main loop run
+           //gameFinished == true then the functions stop and the game over screen comes up
+     window.onload  
+           // draws canvas and activates startpos
+                                        //startpos sets variables to what they start at
+                            
      drawPlayer
+          //draws the player
      PlayerMove
      drawLasers
      laserMove
