@@ -37,7 +37,8 @@
        SPACEBAR = 32;
        UPARROW = 38;
      ## ### Functions
-     mainloop
+     mainloop   // runs 60 times a second running the game
+
      window.onload
      drawPlayer
      PlayerMove
@@ -56,3 +57,4 @@
     ## Arrays
      powerUps = [];
      lasers = [];
+     scientist = []; 
