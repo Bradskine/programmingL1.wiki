@@ -37,29 +37,73 @@
        SPACEBAR = 32;
        UPARROW = 38;
      ## ### Functions
-     mainloop   // runs 60 times a second running the game
-           //gameFinished == false then all the funcions in the main loop run
-           //gameFinished == true then the functions stop and the game over screen comes up
-     window.onload  
+mainloop   // runs 60 times a second running the game
+           //gameFinished == false then all the funcions in 
+          the main loop run
+           //gameFinished == true then the functions stop and 
+        the game over screen comes up
+ window.onload  
            // draws canvas and activates startpos
-                                        //startpos sets variables to what they start at
+                                        //startpos sets 
+              variables to what they start at pressing r 
+               resets game by calling startPos
                             
      drawPlayer
           //draws the player
      PlayerMove
-     drawLasers
+       if(powerUpActive == false) then
+            // if jump key(UPARROW or WKEY pressed player 
+            travels up and if jump keyreleased player travels 
+         down
+       if(powerUPActive == true) then
+            if jump key released gravity flips and the player 
+            either travels up unless touching CELING OR down 
+            unless touching floor
+
+     drawLasers 
+        //forEach loop through lasers array and draw using colorRect function
      laserMove
+        //forEach loop through lasers array moving lasers by changing x pos
+      randLaser
+         //gets all laser variables
+         //create laser object that holds variables
+         //push laser object into lasers array
      drawScore
+         //draws the score when game is running at stops when gameFinished == true
      drawPowerUp
+        //draws the powerUps with chance of spawing every 300 score
      powerUpMove
-     randLaser
+        //uses forEach to make powerUps move
      randPowerUp
+        //randomizes power-up Ypos
+  ##  Events
      keyPressed(evt)
+        //checks if WKEY or UPARROW are being pressed and makes jumpKeyPressed
      keyReleased(evt)
-     colorRect(x, y, w, h, c)
-     drawImg(src, x, y, w, h)
+         //makes jumpKeyPressed = false 
+         //if spaceBarPressed shoots
+
+        colorRect(  x,   y,   w,    h,     c)
+             source,Xpos,Ypos,Width,Height,Color
+     drawImg(src,   x,   y,   w,    h)
      gameOver
-    ## Arrays
-     powerUps = [];
-     lasers = [];
-     scientist = []; 
+  ## Arrays  
+     powerUps (should not have been array as there is rarely if not ever more than one on the screen at the same time)
+     lasers (hold multiple objects for laser info)
+     scientist (hold multiple objects for laser info)
+     
+   ## Object
+     Laser variables   
+        laserXpos,laserYpos,laserWidth,
+        laserHeight,laserXspeeed
+     scientist variables
+         siXpos, siYpos, siSpeed
+      const siHeight, siWidth
+
+    powerUP variables
+         puXpos, puYpos, puSpeed
+        const siHeight, siWidth
+   bullet variables
+      bulletYpos, bulletXpos, bulletSpeed
+      const bullet height, bulletWidth
+     
