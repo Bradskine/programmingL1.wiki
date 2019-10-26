@@ -1,6 +1,6 @@
 Program = Jet-pack Joyride based game
 
-To play fly up with jet pack trying to get as far as you can dodging obstacles that get harder overtime. The longer you survive the higher the score.
+To play fly up with jet pack trying to get as far as you can dodging lasers that get harder overtime. The longer you survive the higher the score. while dodging the lasers you will also need to shoot some evil scientists preventing them from making it across the screen with different lives based on difficulty
 Objective is to get as far as possible and beat high score.
 
 Will have gravity and have ceiling.
