@@ -29,17 +29,17 @@
         name = prompt("What's your name")
         playerAcceleration = -0.5;
        gravityMaxSpeed = 8;
-   ## ## Constants
+##            Constants
        floor = 600;
        ceiling = 50;
        GRAVITYSUITWIDTH = 50;
        GRAVITYSUITHEIGHT = 50;
        SPACEBAR = 32;
        UPARROW = 38;
-     ## ### Functions
-mainloop   // runs 60 times a second running the game
+  ##          Functions
+     //mainloop   // runs 60 times a second running the game
            //gameFinished == false then all the funcions in 
-          the main loop run
+          the main loop run 
            //gameFinished == true then the functions stop and 
         the game over screen comes up
  window.onload  
@@ -92,7 +92,7 @@ mainloop   // runs 60 times a second running the game
      lasers (hold multiple objects for laser info)
      scientist (hold multiple objects for laser info)
      
-   ## Object
+   ## Objects
      Laser variables   
         laserXpos,laserYpos,laserWidth,
         laserHeight,laserXspeeed
