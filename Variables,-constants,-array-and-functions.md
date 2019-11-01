@@ -32,18 +32,19 @@
        floor = 600;
        ceiling = 50;
 ##            Constants
-        ///not many as many of my variables change once when the start position function is called
+        ///not many as many of my variables change once
+      when the start position function is called
        GRAVITYSUITWIDTH = 50;
        GRAVITYSUITHEIGHT = 50;
        SPACEBAR = 32;
        UPARROW = 38;
-  ##          Functions
-     //mainloop   // runs 60 times a second running the game
+  ##     Functions
+     //mainloop   runs 60 times a second running the game
            //gameFinished == false then all the funcions in 
           the main loop run 
            //gameFinished == true then the functions stop and 
         the game over screen comes up
- window.onload  
+           //window.onload  
            // draws canvas and activates startpos
                                         //startpos sets 
               variables to what they start at pressing r 
@@ -89,7 +90,8 @@
      drawImg(src,   x,   y,   w,    h)
      gameOver
   ## Arrays  
-     powerUps (should not have been array as there is rarely if not ever more than one on the screen at the same time)
+     //powerUps (should not have been array as there is rarely if not ever
+      more than one on the screen at the same time)
      lasers (hold multiple objects for laser info)
      scientist (hold multiple objects for laser info)
      
@@ -104,7 +106,7 @@
     powerUP variables
          puXpos, puYpos, puSpeed
         const siHeight, siWidth
-   bullet variables
-      bulletYpos, bulletXpos, bulletSpeed
+    bullet variables
+    //  bulletYpos, bulletXpos, bulletSpeed
       const bullet height, bulletWidth
      
