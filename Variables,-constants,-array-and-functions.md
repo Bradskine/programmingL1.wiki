@@ -29,9 +29,10 @@
         name = prompt("What's your name")
         playerAcceleration = -0.5;
        gravityMaxSpeed = 8;
-##            Constants
        floor = 600;
        ceiling = 50;
+##            Constants
+        ///not many as many of my variables change once when the start position function is called
        GRAVITYSUITWIDTH = 50;
        GRAVITYSUITHEIGHT = 50;
        SPACEBAR = 32;
